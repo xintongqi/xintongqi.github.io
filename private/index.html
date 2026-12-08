@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Private notes</title>
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="stylesheet" href="private.css">
+  <script src="private.js" defer></script>
+</head>
+<body>
+  <header><h1>Private notes</h1></header>
+  <main>
+    <p><a href="../">Home</a></p>
+    <form id="unlock">
+      <label for="password">Password</label>
+      <input id="password" type="password" autocomplete="off" required>
+      <button type="submit">Unlock</button>
+      <p id="status" role="status"></p>
+    </form>
+    <section id="library" hidden>
+      <button id="lock" type="button">Lock</button>
+      <h2>Notes and documents</h2>
+      <p>Select a file to read it or download it.</p>
+      <ul id="files"></ul>
+      <h2 id="title"></h2>
+      <article id="note"></article>
+      <iframe id="html-note" title="HTML note" sandbox hidden></iframe>
+    </section>
+  </main>
+</body>
+</html>

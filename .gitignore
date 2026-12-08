@@ -11,3 +11,7 @@
 
 # Built Visual Studio Code Extensions
 *.vsix
+# Never put private source material or local password files in the site.
+private-source/
+.private-source/
+private-password*

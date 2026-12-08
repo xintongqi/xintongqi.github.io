@@ -1,0 +1,6 @@
+header { position: static; width: auto; padding: 0; }
+main { max-width: 900px; margin: 0 auto; padding: 0 1em 3em; }
+#files li { margin: .4em 0; }
+#note { overflow-wrap: anywhere; }
+#note pre { overflow-x: auto; background: rgb(243, 243, 243); padding: 1em; }
+#html-note { width: 100%; min-height: 70vh; border: 1px solid #ccc; }
